@@ -7,7 +7,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <title>속초 중국집 차니반점 | 해물쟁반짜장·짬뽕·탕수육</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="속초 동명동 중식당 차니반점. 해물쟁반짜장(철판짜장)·짬뽕·짜장면·탕수육 전문. 속초법원 건너편, 브레이크타임 없이 운영합니다. 전화주문 010-9617-8220">
+    <meta name="description" content="속초 동명동 중식당 차니반점. 해물쟁반짜장(철판짜장)·짬뽕·짜장면·탕수육 전문. 월~목 11:00~19:30, 금 11:00~15:00, 토 11:00~19:30, 일요일 정기휴무, 브레이크타임 없음. 전화주문 010-9617-8220">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://www.chaniban.co.kr/">
     <meta property="og:type" content="website">
@@ -18,6 +18,8 @@
     <link rel="icon" href="/favicon.ico">
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
     <link rel="stylesheet" href="css/style.css">
+    <!-- 첫 화면 대표 이미지를 미리 요청해 초기 표시 지연을 줄입니다. -->
+    <link rel="preload" as="image" href="img/sea-tray.png">
     
 <script type="application/ld+json">
 {
@@ -121,8 +123,8 @@
       },
       {
         "@type": "MenuItem",
-        "name": "탕수육",
-        "description": "겉은 바삭하고 속은 촉촉한 탕수육",
+        "name": "등심탕수육",
+        "description": "등심탕수육. 미니 15,000원, 중 23,000원, 대 32,000원, 특대 39,000원",
         "offers": {
           "@type": "AggregateOffer",
           "lowPrice": "15000",
@@ -151,13 +153,13 @@
         "Wednesday",
         "Thursday"
       ],
-      "opens": "11:30",
+      "opens": "11:00",
       "closes": "19:30"
     },
     {
       "@type": "OpeningHoursSpecification",
       "dayOfWeek": "Friday",
-      "opens": "11:30",
+      "opens": "11:00",
       "closes": "15:00"
     },
     {
@@ -200,7 +202,8 @@
                  alt="속초 차니반점에서 판매하는 짜장면"
                  width="1024"
                  height="1280"
-                 decoding="async">
+                 decoding="async"
+                 loading="lazy">
             <h3>짜장면</h3>
             <p class="desc">춘장과 양파를 볶아 깊고 구수한 맛</p>
             <p class="price">8,000원</p>
@@ -211,7 +214,8 @@
                  alt="속초 차니반점의 해산물이 들어간 짬뽕"
                  width="1024"
                  height="1280"
-                 decoding="async">
+                 decoding="async"
+                 loading="lazy">
             <h3>짬뽕</h3>
             <p class="desc">새우,오징어,홍합,가리비,목이버섯,새송이버섯</p>
             <p class="price">11,000원</p>
@@ -222,7 +226,8 @@
                  alt="속초 차니반점 해물쟁반짜장, 뜨거운 철판에 제공하는 철판짜장"
                  width="1024"
                  height="1280"
-                 decoding="async">
+                 decoding="async"
+                 loading="lazy">
             <h3>해물쟁반짜장</h3>
             <p class="desc">해산물과 채소를 볶아 뜨거운 철판에 지글지글 제공하는 해물쟁반짜장</p>
             <p class="price">12,000원</p>
@@ -233,26 +238,20 @@
                  alt="탕수육"
                  width="1024"
                  height="1280"
-                 decoding="async">
-            <h3>탕수육</h3>
-            <p class="desc">겉은 바삭하고 속은 촉촉한 탕수육,튀김옷 얇음</p>
-            <p class="price">15,000원 ~ 39,000원</p>
+                 decoding="async"
+                 loading="lazy">
+            <h3>등심탕수육</h3>
+            <p class="desc">등심탕수육, 튀김옷 얇음</p>
+            <p class="price">미니 15,000원 · 중 23,000원 · 대 32,000원 · 특대 39,000원</p>
             <p class="allergy">알레르기: 돼지고기, 계란</p>
         </div>
-        <!-------<div class="menu-card soldout">
-            <img src="img/img_prepa.png" alt="동파육">
-            <h3>동파육</h3>
-            <p class="desc">천천히 졸여낸 부드러운 동파육</p>
-            <p class="price">미판매중</p>
-            <p class="allergy">알레르기: 돼지고기, 대두, 밀</p>
-        </div>
-        ----->
         <div class="menu-card">
             <img src="img/img_prepa.png"
                  alt="중화제육덮밥"
                  width="1024"
                  height="1280"
-                 decoding="async">
+                 decoding="async"
+                 loading="lazy">
             <h3>중화제육덮밥</h3>
             <p class="desc">불향 가득한 매콤한 중화풍 제육볶음</p>
             <p class="price">12,000원</p>
@@ -263,8 +262,8 @@
 <section class="business-hours" aria-label="영업시간">
     <h2>영업시간</h2>
     <div class="hours-list">
-        <div><span>월요일 ~ 목요일</span><span>11:30 ~ 19:30</span></div>
-        <div><span>금요일</span><span>11:30 ~ 15:00</span></div>
+        <div><span>월요일 ~ 목요일</span><span>11:00 ~ 19:30</span></div>
+        <div><span>금요일</span><span>11:00 ~ 15:00</span></div>
         <div><span>토요일</span><span>11:00 ~ 19:30</span></div>
         <div><span>일요일</span><span class="closed">정기휴무</span></div>
     </div>
