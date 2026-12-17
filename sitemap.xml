@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.chaniban.co.kr/</loc></url>
-  <url><loc>https://www.chaniban.co.kr/route.html</loc></url>
-  <url><loc>https://www.chaniban.co.kr/faq.html</loc></url>
-  <url><loc>https://www.chaniban.co.kr/chani_menu_en.html</loc></url>  
+  <url><loc>https://chaniban.co.kr/</loc></url>
+  <url><loc>https://chaniban.co.kr/route.html</loc></url>
+  <url><loc>https://chaniban.co.kr/faq.html</loc></url>
+  <url><loc>https://chaniban.co.kr/menu.html</loc></url>
+  <url><loc>https://chaniban.co.kr/menu-ko.html</loc></url>
+  <url><loc>https://chaniban.co.kr/menu-en.html</loc></url>
 </urlset>

@@ -13,4 +13,4 @@ Allow: /
 User-agent: Googlebot
 Allow: /
 
-Sitemap: https://www.chaniban.co.kr/sitemap.xml
+Sitemap: https://chaniban.co.kr/sitemap.xml
