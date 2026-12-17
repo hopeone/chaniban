@@ -245,6 +245,20 @@
     color: #1C0E06;
   }
 
+  /* 메뉴명 아래에 표시되는 상세 설명입니다. 메뉴명보다 작게 표시하고
+     긴 문장도 줄바꿈하여 모바일 화면에서 읽기 쉽게 유지합니다. */
+  .menu-description {
+    display: block;
+    margin-top: 3px;
+    color: #8B7355;
+    font-family: 'Noto Sans KR', sans-serif;
+    font-size: 10.5px;
+    font-weight: 400;
+    line-height: 1.5;
+    letter-spacing: 0;
+    overflow-wrap: anywhere;
+  }
+
   .menu-price {
     font-family: 'Noto Sans KR', sans-serif;
     font-size: 15px;
@@ -357,6 +371,34 @@
     }
   }
 
+  /* 작은 화면에서는 고정 A4 폭을 화면 폭에 맞춰 줄여 설명과 가격이
+     가로로 잘리지 않도록 합니다. 인쇄 화면은 기존 A4 레이아웃을 유지합니다. */
+  @media screen and (max-width: 700px) {
+    body { width: 100%; min-height: 100vh; }
+    .page {
+      width: 100%;
+      min-height: 100vh;
+      grid-template-columns: minmax(110px, 28vw) minmax(0, 1fr);
+    }
+    .sidebar { padding: 28px 12px; }
+    .sidebar-logo img { max-width: 100%; height: auto; }
+    .content { padding: 28px 16px 36px 18px; }
+    .content-header { padding-right: 64px; }
+    .content > div[style*="top: 44px"] {
+      top: 28px !important;
+      right: 16px !important;
+    }
+    .content > div[style*="top: 44px"] img {
+      width: 48px !important;
+      height: 48px !important;
+    }
+    .menu-item { gap: 8px; }
+    .menu-name { font-size: 14px; }
+    .menu-description { font-size: 10px; line-height: 1.45; }
+    .menu-price, .sub-price { font-size: 13px; }
+    .menu-list[style] { grid-template-columns: 1fr !important; }
+  }
+
 </style>
 </head>
 <body>
@@ -446,19 +488,19 @@
       </div>
       <div class="menu-list">
         <div class="menu-item">
-          <span class="menu-name">짜장면</span>
+          <span class="menu-name">짜장면<span class="menu-description">물을 넣지 않고 볶아 춘장과 채소 본연의 맛을 살린 달콤하고 담백한 짜장면</span></span>
           <span class="menu-price">8,000</span>
         </div>
         <div class="menu-item">
-          <span class="menu-name">해물짬뽕</span>
+          <span class="menu-name">해물짬뽕<span class="menu-description">신선한 채소와 다양한 해산물을 매콤하게 볶아 깊고 진한 육수로 끓여낸 차니반점의 대표 짬뽕</span></span>
           <span class="menu-price">11,000</span>
         </div>
         <div class="menu-item">
-          <span class="menu-name">해물쟁반짜장</span>
+          <span class="menu-name">해물쟁반짜장<span class="menu-description">차니반점 특제 짜장 소스에 다양한 해산물을 볶아 뜨거운 철판에 제공하는 쟁반짜장</span></span>
           <span class="menu-price">12,000</span>
         </div>
          <div class="menu-item">
-          <span class="menu-name">소고기짬뽕</span>
+          <span class="menu-name">소고기짬뽕<span class="menu-description">소고기와 채소를 볶아 깊고 진한 국물 맛을 살린 얼큰한 짬뽕</span></span>
           <span class="menu-price">13,000</span>
         </div>
         <div class="extra-notice">
@@ -480,15 +522,15 @@
       </div>
       <div class="menu-list">
         <div class="menu-item">
-          <span class="menu-name">해물짬뽕밥</span>
+          <span class="menu-name">해물짬뽕밥<span class="menu-description">얼큰하고 진한 해물짬뽕 국물을 밥과 함께 즐기는 메뉴</span></span>
           <span class="menu-price">11,000</span>
         </div>
         <div class="menu-item">
-          <span class="menu-name">소고기짬뽕밥</span>
+          <span class="menu-name">소고기짬뽕밥<span class="menu-description">소고기의 깊은 풍미와 얼큰한 짬뽕 국물을 밥과 함께 즐기는 메뉴</span></span>
           <span class="menu-price">13,000</span>
         </div>
         <div class="menu-item">
-          <span class="menu-name">중화제육덮밥 <span style="font-size:11px; color:#8B7355; font-weight:400;">(계란후라이 없음)</span></span>
+          <span class="menu-name">중화제육덮밥 <span style="font-size:11px; color:#8B7355; font-weight:400;">(계란후라이 없음)</span><span class="menu-description">불향 가득한 매콤한 중화풍 제육볶음을 밥과 함께 즐기는 덮밥</span></span>
           <span class="menu-price">12,000</span>
         </div>
         <div class="menu-item">
@@ -511,7 +553,7 @@
       <div class="menu-list">
         <!-- 등심탕수육 하이라이트 -->
         <div class="menu-item">
-          <span class="menu-name">등심탕수육</span>
+          <span class="menu-name">등심탕수육<span class="menu-description">돼지고기 등심에 얇은 튀김옷을 입혀 바삭하게 튀겨낸 탕수육</span></span>
         </div>
         <div class="sub-item">
           <span class="sub-name">미니</span>
@@ -530,7 +572,7 @@
           <span class="sub-price">39,000</span>
         </div>
         <div class="menu-item">
-          <span class="menu-name">튀김만두 (8P)</span>
+          <span class="menu-name">튀김만두 (8P)<span class="menu-description">노릇노릇하고 바삭하게 튀겨낸 만두</span></span>
           <span class="menu-price">6,000</span>
         </div>
       </div>
