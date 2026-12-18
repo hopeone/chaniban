@@ -19,14 +19,14 @@
     width: 794px;
     min-height: 1123px;
     display: grid;
-    grid-template-columns: 210px 1fr;
+    grid-template-columns: 150px minmax(0, 1fr);
     position: relative;
   }
 
   /* 왼쪽 사이드바 */
   .sidebar {
     background: #2C1810;
-    padding: 50px 24px;
+    padding: 35px 15px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -134,7 +134,7 @@
   /* 오른쪽 콘텐츠 */
   .content {
     background: #EDE6D3;
-    padding: 44px 42px 50px 38px;
+    padding: 36px 28px 36px 28px;
     position: relative;
   }
 
@@ -391,7 +391,7 @@
     .sidebar-restaurant { font-size: 11px; }
     .sidebar-illust { margin-top: 8px; transform: scale(.65); transform-origin: bottom center; }
     .sidebar-hours { padding-top: 10px; }
-    .hours-label { font-size: 8px; margin-bottom: 5px; }
+    .hours-label { font-size: 12px; margin-bottom: 5px; }
     .hours-row { margin-bottom: 3px; }
     .hours-day { font-size: 9px; }
     .hours-time { font-size: 12px; }
@@ -404,18 +404,18 @@
     .content > div[style*="top: 44px"] { top: 24px !important; right: 26px !important; }
     .content > div[style*="top: 44px"] img { width: 48px !important; height: 48px !important; }
 
-    .section { margin-bottom: 10px; }
-    .section-label { padding: 5px 10px; margin-bottom: 5px; gap: 8px; }
+    .section { margin-bottom: 15px; }
+    .section-label { padding: 7px 10px; margin-bottom: 7px; gap: 8px; }
     .section-num { font-size: 18px; }
     .section-title-kr { font-size: 12px; }
     .section-title-en { font-size: 8px; }
-    .menu-item { padding: 3px 0; gap: 8px; }
-    .menu-name { font-size: 12.5px; line-height: 1.2; }
-    .menu-description { font-size: 8.5px; line-height: 1.25; margin-top: 1px; }
-    .menu-price { font-size: 12px; }
-    .sub-item { padding: 1px 0 1px 10px; }
-    .sub-name { font-size: 11px; }
-    .sub-price { font-size: 11px; }
+    .menu-item { padding: 5px 0; gap: 8px; }
+    .menu-name { font-size: 15px; line-height: 1.25; }
+    .menu-description { font-size: 10.5px; line-height: 1.4; margin-top: 2px; }
+    .menu-price { font-size: 14px; }
+    .sub-item { padding: 3px 0 3px 10px; }
+    .sub-name { font-size: 13px; }
+    .sub-price { font-size: 13px; }
     .extra-notice { padding: 4px 8px; margin-top: 3px; }
     .extra-notice-text { font-size: 9px; }
     .extra-notice-price { font-size: 10px; }
@@ -434,7 +434,7 @@
     .page {
       width: 100%;
       min-height: 100vh;
-      grid-template-columns: minmax(110px, 28vw) minmax(0, 1fr);
+      grid-template-columns: minmax(85px, 20vw) minmax(0, 1fr);
     }
     .sidebar { padding: 28px 12px; }
     .sidebar-logo img { max-width: 100%; height: auto; }
@@ -455,6 +455,12 @@
     .menu-list[style] { grid-template-columns: 1fr !important; }
   }
 
+
+  .sidebar-logo img { max-width: 100%; height: auto; }
+  .sidebar-illust svg { max-width: 100%; }
+  @media screen and (min-width: 701px) {
+    .content > div[style*="top: 44px"] { top: 36px !important; right: 28px !important; }
+  }
 </style>
 </head>
 <body>
