@@ -4,6 +4,37 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>차니반점 메뉴판</title>
+<!-- 메뉴명과 가격을 바꿀 때 아래 구조화 데이터와 본문을 함께 수정합니다. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Menu",
+  "url": "https://chaniban.co.kr/menu.html",
+  "inLanguage": "ko",
+  "hasMenuItem": [
+    {"@type": "MenuItem", "name": "짜장면", "description": "물을 넣지 않고 볶아 춘장과 채소 본연의 맛을 살린 달콤하고 담백한 짜장면", "offers": {"@type": "Offer", "price": "8000", "priceCurrency": "KRW"}},
+    {"@type": "MenuItem", "name": "해물짬뽕", "description": "신선한 채소와 다양한 해산물을 매콤하게 볶아 깊고 진한 육수로 끓여낸 차니반점의 대표 짬뽕", "offers": {"@type": "Offer", "price": "11000", "priceCurrency": "KRW"}},
+    {"@type": "MenuItem", "name": "해물쟁반짜장 (1인분)", "description": "차니반점 특제 짜장 소스에 다양한 해산물을 볶아 뜨거운 철판에 제공하는 쟁반짜장 매장 식사 전용 · 혼밥 가능", "offers": {"@type": "Offer", "price": "12000", "priceCurrency": "KRW"}},
+    {"@type": "MenuItem", "name": "소고기짬뽕", "description": "소고기와 채소를 볶아 깊고 진한 국물 맛을 살린 얼큰한 짬뽕", "offers": {"@type": "Offer", "price": "13000", "priceCurrency": "KRW"}},
+    {"@type": "MenuItem", "name": "모든 면 메뉴 곱빼기", "description": "추가 금액", "offers": {"@type": "Offer", "price": "1000", "priceCurrency": "KRW"}},
+    {"@type": "MenuItem", "name": "해물짬뽕밥", "description": "얼큰하고 진한 해물짬뽕 국물을 밥과 함께 즐기는 메뉴", "offers": {"@type": "Offer", "price": "11000", "priceCurrency": "KRW"}},
+    {"@type": "MenuItem", "name": "소고기짬뽕밥", "description": "소고기의 깊은 풍미와 얼큰한 짬뽕 국물을 밥과 함께 즐기는 메뉴", "offers": {"@type": "Offer", "price": "13000", "priceCurrency": "KRW"}},
+    {"@type": "MenuItem", "name": "중화제육덮밥", "description": "(계란후라이 없음) 불향 가득한 매콤한 중화풍 제육볶음을 밥과 함께 즐기는 덮밥", "offers": {"@type": "Offer", "price": "12000", "priceCurrency": "KRW"}},
+    {"@type": "MenuItem", "name": "공기밥", "offers": {"@type": "Offer", "price": "1000", "priceCurrency": "KRW"}},
+    {"@type": "MenuItem", "name": "등심탕수육 (미니)", "description": "돼지고기 등심에 얇은 튀김옷을 입혀 바삭하게 튀겨낸 탕수육", "offers": {"@type": "Offer", "price": "15000", "priceCurrency": "KRW"}},
+    {"@type": "MenuItem", "name": "등심탕수육 (소)", "description": "돼지고기 등심에 얇은 튀김옷을 입혀 바삭하게 튀겨낸 탕수육", "offers": {"@type": "Offer", "price": "23000", "priceCurrency": "KRW"}},
+    {"@type": "MenuItem", "name": "등심탕수육 (중)", "description": "돼지고기 등심에 얇은 튀김옷을 입혀 바삭하게 튀겨낸 탕수육", "offers": {"@type": "Offer", "price": "32000", "priceCurrency": "KRW"}},
+    {"@type": "MenuItem", "name": "등심탕수육 (대)", "description": "돼지고기 등심에 얇은 튀김옷을 입혀 바삭하게 튀겨낸 탕수육", "offers": {"@type": "Offer", "price": "39000", "priceCurrency": "KRW"}},
+    {"@type": "MenuItem", "name": "튀김만두 (8P)", "description": "노릇노릇하고 바삭하게 튀겨낸 만두", "offers": {"@type": "Offer", "price": "6000", "priceCurrency": "KRW"}},
+    {"@type": "MenuItem", "name": "소주 · 맥주", "offers": {"@type": "Offer", "price": "5000", "priceCurrency": "KRW"}},
+    {"@type": "MenuItem", "name": "아사히 슈퍼드라이", "offers": {"@type": "Offer", "price": "5000", "priceCurrency": "KRW"}},
+    {"@type": "MenuItem", "name": "연태주 (소)", "offers": {"@type": "Offer", "price": "10000", "priceCurrency": "KRW"}},
+    {"@type": "MenuItem", "name": "이과두주", "offers": {"@type": "Offer", "price": "5000", "priceCurrency": "KRW"}},
+    {"@type": "MenuItem", "name": "고량주", "offers": {"@type": "Offer", "price": "6000", "priceCurrency": "KRW"}},
+    {"@type": "MenuItem", "name": "음료수", "offers": {"@type": "Offer", "price": "2000", "priceCurrency": "KRW"}}
+  ]
+}
+</script>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;700;900&family=Noto+Sans+KR:wght@300;400;500;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -558,8 +589,8 @@
           <span class="menu-price">11,000</span>
         </div>
         <div class="menu-item">
-          <span class="menu-name">해물쟁반짜장<span class="menu-description">차니반점 특제 짜장 소스에 다양한 해산물을 볶아 뜨거운 철판에 제공하는 쟁반짜장</span></span>
-          <span class="menu-price">12,000</span>
+          <span class="menu-name">해물쟁반짜장 (1인분)<span class="menu-description">차니반점 특제 짜장 소스에 다양한 해산물을 볶아 뜨거운 철판에 제공하는 쟁반짜장<br>매장 식사 전용 · 혼밥 가능</span></span>
+          <span class="menu-price">12,000원</span>
         </div>
          <div class="menu-item">
           <span class="menu-name">소고기짬뽕<span class="menu-description">소고기와 채소를 볶아 깊고 진한 국물 맛을 살린 얼큰한 짬뽕</span></span>

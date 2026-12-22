@@ -5,6 +5,37 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Chaniban Menu</title>
+<!-- 메뉴명과 가격을 바꿀 때 아래 구조화 데이터와 본문을 함께 수정합니다. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Menu",
+  "url": "https://chaniban.co.kr/menu-en.html",
+  "inLanguage": "en",
+  "hasMenuItem": [
+    {"@type": "MenuItem", "name": "Jjajangmyeon (Black Bean Noodles)", "description": "Stir-fried without water to bring out the natural sweetness and mild flavor of black bean paste and vegetables.", "offers": {"@type": "Offer", "price": "8000", "priceCurrency": "KRW"}},
+    {"@type": "MenuItem", "name": "Spicy Seafood Noodle Soup", "description": "Fresh vegetables and assorted seafood are stir-fried, then simmered in a rich, spicy broth.", "offers": {"@type": "Offer", "price": "11000", "priceCurrency": "KRW"}},
+    {"@type": "MenuItem", "name": "Seafood Black Bean Noodles (Single Serving)", "description": "Seafood stir-fried in Chani's signature black bean sauce and served sizzling on a hot iron plate. Dine-in Only · Solo diners welcome.", "offers": {"@type": "Offer", "price": "12000", "priceCurrency": "KRW"}},
+    {"@type": "MenuItem", "name": "Spicy Beef Noodle Soup", "description": "Beef and vegetables are stir-fried to create a hearty, deeply flavored spicy soup.", "offers": {"@type": "Offer", "price": "13000", "priceCurrency": "KRW"}},
+    {"@type": "MenuItem", "name": "Large portion (any noodle dish)", "description": "Extra charge", "offers": {"@type": "Offer", "price": "1000", "priceCurrency": "KRW"}},
+    {"@type": "MenuItem", "name": "Spicy Seafood Soup with Rice", "description": "Enjoy the rich, spicy seafood soup with steamed rice.", "offers": {"@type": "Offer", "price": "11000", "priceCurrency": "KRW"}},
+    {"@type": "MenuItem", "name": "Spicy Beef Soup with Rice", "description": "Enjoy the deep flavor of beef and spicy soup with steamed rice.", "offers": {"@type": "Offer", "price": "13000", "priceCurrency": "KRW"}},
+    {"@type": "MenuItem", "name": "Chinese-Style Spicy Pork Rice Bowl", "description": "(No fried egg) Spicy, wok-fired Chinese-style pork stir-fry served over rice.", "offers": {"@type": "Offer", "price": "12000", "priceCurrency": "KRW"}},
+    {"@type": "MenuItem", "name": "Steamed Rice", "offers": {"@type": "Offer", "price": "1000", "priceCurrency": "KRW"}},
+    {"@type": "MenuItem", "name": "Sweet and Sour Pork Loin (Mini)", "description": "Pork loin in a thin, crisp batter, fried until golden and crunchy.", "offers": {"@type": "Offer", "price": "15000", "priceCurrency": "KRW"}},
+    {"@type": "MenuItem", "name": "Sweet and Sour Pork Loin (Small)", "description": "Pork loin in a thin, crisp batter, fried until golden and crunchy.", "offers": {"@type": "Offer", "price": "23000", "priceCurrency": "KRW"}},
+    {"@type": "MenuItem", "name": "Sweet and Sour Pork Loin (Medium)", "description": "Pork loin in a thin, crisp batter, fried until golden and crunchy.", "offers": {"@type": "Offer", "price": "32000", "priceCurrency": "KRW"}},
+    {"@type": "MenuItem", "name": "Sweet and Sour Pork Loin (Large)", "description": "Pork loin in a thin, crisp batter, fried until golden and crunchy.", "offers": {"@type": "Offer", "price": "39000", "priceCurrency": "KRW"}},
+    {"@type": "MenuItem", "name": "Fried Dumplings (8 pcs)", "description": "Golden, crispy dumplings fried until perfectly browned.", "offers": {"@type": "Offer", "price": "6000", "priceCurrency": "KRW"}},
+    {"@type": "MenuItem", "name": "Soju / Beer", "offers": {"@type": "Offer", "price": "5000", "priceCurrency": "KRW"}},
+    {"@type": "MenuItem", "name": "Asahi Super Dry", "offers": {"@type": "Offer", "price": "5000", "priceCurrency": "KRW"}},
+    {"@type": "MenuItem", "name": "Yantai Baijiu (Small)", "offers": {"@type": "Offer", "price": "10000", "priceCurrency": "KRW"}},
+    {"@type": "MenuItem", "name": "Erguotou", "offers": {"@type": "Offer", "price": "5000", "priceCurrency": "KRW"}},
+    {"@type": "MenuItem", "name": "Sorghum Liquor", "offers": {"@type": "Offer", "price": "6000", "priceCurrency": "KRW"}},
+    {"@type": "MenuItem", "name": "Soft Drinks", "offers": {"@type": "Offer", "price": "2000", "priceCurrency": "KRW"}}
+  ]
+}
+</script>
   <link
     href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;700;900&family=Noto+Sans+KR:wght@300;400;500;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap"
     rel="stylesheet">
@@ -775,9 +806,9 @@
             <span class="menu-price">11,000</span>
           </div>
           <div class="menu-item">
-            <span class="menu-name">Seafood Black Bean Noodles (Platter)<span class="menu-description">Seafood
-                stir-fried in Chani's signature black bean sauce and served sizzling on a hot iron plate.</span></span>
-            <span class="menu-price">12,000</span>
+            <span class="menu-name">Seafood Black Bean Noodles (Single Serving)<span class="menu-description">Seafood
+                stir-fried in Chani's signature black bean sauce and served sizzling on a hot iron plate.<br>Dine-in Only · Solo diners welcome.</span></span>
+            <span class="menu-price">₩12,000</span>
           </div>
           <div class="menu-item">
             <span class="menu-name">Spicy Beef Noodle Soup<span class="menu-description">Beef and vegetables are
