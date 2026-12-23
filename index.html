@@ -104,6 +104,8 @@
   ]
 }
 </script>
+<link rel="stylesheet" href="css/bottom-bar.css">
+<script src="store-actions.js" defer></script>
 </head>
 <body>
 <header class="header">
@@ -111,7 +113,7 @@
     <p>속초 동명동 중국집</p>
     <p>속초법원 건너편에 위치한 중식당 차니반점입니다.</p>
     <nav class="nav">
-        <a href="index.html" class="active">메뉴</a>
+        <a href="index.html" class="active" aria-current="page">메뉴</a>
         <a href="route.html">찾아오는 길</a>
         <a href="faq.html">자주 묻는 질문</a>
         <a href="menu-ko.html">한글 메뉴판</a>
@@ -122,10 +124,11 @@
   <div class="hero-inner">
     <p class="eyebrow">SOKCHO · CHANI CHINESE RESTAURANT</p>
     <h2 id="hero-title">속초 중식당 차니반점의<br><em>해물쟁반짜장</em></h2>
+    <p class="hero-location">속초시외버스터미널 근처, 속초법원 건너편</p>
     <p class="hero-copy">속초 동명동 속초법원 건너편, 도로변 출입구로 바로 입장할 수 있는 중국집 차니반점입니다.</p>
     <a class="hero-link" href="#signature">대표 메뉴 살펴보기 <span aria-hidden="true">↗</span></a>
   </div>
-  <div class="hero-photo" role="img" aria-label="차니반점 해물쟁반짜장 사진"></div>
+  <img class="hero-photo" src="img/sea-tray.png" width="1023" height="1280" fetchpriority="high" alt="차니반점 해물쟁반짜장 사진">
 </section>
 <main class="menu-section" id="signature">
     <p class="section-kicker">OUR MENU</p>

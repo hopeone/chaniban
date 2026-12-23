@@ -460,7 +460,7 @@
 
   /* 작은 화면에서는 고정 A4 폭을 화면 폭에 맞춰 줄여 설명과 가격이
      가로로 잘리지 않도록 합니다. 인쇄 화면은 기존 A4 레이아웃을 유지합니다. */
-  @media screen and (max-width: 700px) {
+  @media screen and (max-width: 793px) {
     body { width: 100%; min-height: 100vh; }
     .page {
       width: 100%;
@@ -487,6 +487,8 @@
   }
 
 </style>
+<link rel="stylesheet" href="css/bottom-bar.css">
+<script src="store-actions.js" defer></script>
 </head>
 <body>
 <div class="page">
