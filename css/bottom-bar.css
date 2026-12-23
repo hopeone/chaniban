@@ -57,9 +57,7 @@
   .order-close { right: 12px; }
   .order-back { left: 12px; }
   /* 플랫폼 색은 아이콘에만 적용해 설명 글자의 명암 대비를 유지합니다. */
-  .order-options svg { color: #03C75A; flex-shrink: 0; }
-  .order-options .baemin svg { color: #2AC1BC; }
-  .order-options .ddangyo svg { color: #F05A22; }
+  .order-options svg { color: var(--channel-color); flex-shrink: 0; }
   .order-options small { display: block; margin-top: 3px; font-size: .8125rem; font-weight: 400; color: #d1ceca; }
   #order-sheet .order-options > * {
     width: 100%;
