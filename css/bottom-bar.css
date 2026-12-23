@@ -59,6 +59,17 @@
   /* 플랫폼 색은 아이콘에만 적용해 설명 글자의 명암 대비를 유지합니다. */
   .order-options svg { color: var(--channel-color); flex-shrink: 0; }
   .order-options small { display: block; margin-top: 3px; font-size: .8125rem; font-weight: 400; color: #d1ceca; }
+  #order-sheet #directions > a { min-height: 48px; margin-top: 8px; text-decoration: underline; }
+  #directions label { display: block; padding-top: 12px; }
+  #directions input { width: 8em; min-height: 44px; font-size: 16px; text-align: center; }
+  .copy-toast:not(:empty) {
+    position: sticky;
+    bottom: var(--safe-bottom);
+    background: #d5b77d;
+    color: #161819;
+    border-radius: 8px;
+    padding: 12px;
+  }
   #order-sheet .order-options > * {
     width: 100%;
     box-sizing: border-box;
