@@ -36,7 +36,7 @@
     cursor: pointer;
   }
   .store-actions > * { flex-direction: column; gap: 4px; min-height: var(--bar-height); }
-  .store-actions button, #order-sheet a svg { color: #43e58d; }
+  #order-sheet [hidden] { display: none; }
   #order-sheet[open] {
     display: block;
     position: fixed;
@@ -53,8 +53,18 @@
   html:has(#order-sheet[open]) { overflow: hidden; }
   #order-sheet > div { padding: 12px 20px calc(24px + var(--safe-bottom)); }
   #order-sheet h2 { margin: 0; font-size: 1.2rem; line-height: 48px; color: #faf6ef; }
-  #order-sheet button { position: absolute; right: 12px; top: 12px; width: 48px; height: 48px; }
-  #order-sheet a {
+  #order-sheet > div > button { position: absolute; top: 12px; width: 48px; height: 48px; }
+  .order-close { right: 12px; }
+  .order-back { left: 12px; }
+  /* 플랫폼 색은 아이콘에만 적용해 설명 글자의 명암 대비를 유지합니다. */
+  .order-options svg { color: #03C75A; flex-shrink: 0; }
+  .order-options .baemin svg { color: #2AC1BC; }
+  .order-options .ddangyo svg { color: #F05A22; }
+  .order-options small { display: block; margin-top: 3px; font-size: .8125rem; font-weight: 400; color: #d1ceca; }
+  #order-sheet .order-options > * {
+    width: 100%;
+    box-sizing: border-box;
+    text-align: left;
     justify-content: start;
     gap: 14px;
     margin-top: 10px;
@@ -64,7 +74,11 @@
     color: #faf6ef;
     font-size: 1rem;
   }
-  #order-sheet a::after { content: ''; margin-left: auto; width: 8px; height: 8px; border: solid #bbb; border-width: 2px 2px 0 0; transform: rotate(45deg); }
+  .order-options > *::after { content: ''; margin-left: auto; width: 8px; height: 8px; border: solid #bbb; border-width: 2px 2px 0 0; transform: rotate(45deg); }
+  @media (prefers-reduced-motion: no-preference) {
+    .order-options { animation: order-enter .16s ease-out; }
+    @keyframes order-enter { from { opacity: .4; transform: translateY(6px); } }
+  }
   :is(.store-actions, #order-sheet) :focus-visible { outline: 2px solid white; outline-offset: -4px; }
   :is(.store-actions, #order-sheet) :is(a,button):active { transform: scale(.95); }
 }
